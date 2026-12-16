@@ -1,7 +1,7 @@
 
 
 resource "random_string" "example" {
-  count = 05
+  count = 5
   length  = var.length
   special = var.special
 }
